@@ -31,7 +31,7 @@ Fewer elements, more thinking per element. Remove until removing the next thing 
 - Accent is rare and reserved for emphasis (primary action, key data). Spent everywhere, it stops meaning anything.
 - High contrast where it matters; muted everywhere else.
 - Dark mode is not "invert the colors" — it's its own composition, with re-considered surface levels and accent saturation.
-- Avoid the AI/SaaS default palette (purple/violet gradient on white). Pick something the category isn't already wearing.
+- Avoid the AI/SaaS default palette (purple/violet gradient on white, or the cyan→navy→purple mesh). Pick something the category isn't already wearing; offer monochrome, single-hue, warm or off-white directions first.
 
 ### Space as composition
 - A clear rhythm of spacing tokens (e.g. 4 / 8 / 16 / 24 / 32 / 48 / 64) — and commit to it. Ad-hoc gaps (13px, 17px, 22px) read as careless.
